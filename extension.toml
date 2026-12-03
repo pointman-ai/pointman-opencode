@@ -1,8 +1,8 @@
 [extension]
 id = "opencode"
 name = "OpenCode"
-version = "0.2.1"
-node = ">=0.6,<1"
+version = "0.2.2"
+node = ">=0.6.2,<1"           # [harness.sign_in] args: older nodes refuse it
 publisher = "aurelio"
 summary = "OpenCode with the machine's sign-in and private agent configuration."
 
@@ -21,6 +21,7 @@ asset = "opencode-{platform}.tar.gz"
 
 [harness.sign_in]
 how = "opencode auth login (in your normal machine environment)"
+args = ["auth", "login"]                    # `/opencode add` in the app, `pointman opencode add` on the machine
 
 [harness.run]
 prompt = "arg"
