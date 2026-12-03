@@ -10,8 +10,9 @@ The runtime owner confirmed the 0.4.3 release floor.
 
 ## Install and sign in
 
-Install the official OpenCode v2 CLI for the machine, then run `opencode auth login`
-in the ordinary machine environment. The release installer uses this repository’s checksum-verified repacks of official
+Install the official OpenCode v2 CLI for the machine, then sign it in: `/opencode add` in the app opens a
+terminal on the machine running `opencode auth login` in the ordinary machine environment (`pointman opencode add` in a
+terminal there). The release installer uses this repository’s checksum-verified repacks of official
 2.2.1 binaries; it does not install npm’s potentially different CLI generation. mac-m4 currently
 has `/opt/homebrew/bin/opencode`, version 2.2.1. Other platforms are unverified.
 No key form or vault secret is defined by this extension.
